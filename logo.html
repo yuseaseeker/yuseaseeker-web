@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>欲海星辰 · 品牌标识</title>
+<style>
+  :root {
+    --bg: #06070c;
+    --ink: #eef0f6;
+    --muted: #8b91a3;
+    --muted-2: #5f6577;
+    --line: rgba(255,255,255,.09);
+    --star: #ffd79a;
+    --sea: #7ce8d5;
+    --mono: "JetBrains Mono","Cascadia Mono",Consolas,monospace;
+    --sans: "Inter","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); line-height: 1.7;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.025) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  .wrap { width: min(1040px, calc(100% - 40px)); margin: 0 auto; padding: 64px 0 96px; }
+  .kicker { font-family: var(--mono); font-size: .66rem; letter-spacing: .22em; color: var(--muted-2); text-transform: uppercase; }
+  h1 { margin: 14px 0 0; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.03em; line-height: 1.15; }
+  .intro { margin-top: 14px; color: var(--muted); max-width: 54ch; font-size: .95rem; }
+  .rule { margin: 40px 0 0; border: 0; border-top: 1px solid var(--line); }
+  .grid { display: grid; gap: 16px; margin-top: 16px; }
+  .two { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .panel {
+    position: relative; border: 1px solid var(--line); border-radius: 2px;
+    background: radial-gradient(600px 300px at 50% -20%, rgba(255,215,154,.07), transparent 60%), #0a0c13;
+    min-height: 260px; display: grid; place-items: center; padding: 40px; overflow: hidden;
+  }
+  .panel::after {
+    content: ""; position: absolute; inset: 18px; border: 1px dashed rgba(255,255,255,.06); pointer-events: none;
+  }
+  .panel img { max-width: 100%; }
+  .mark-lg { width: 190px; filter: drop-shadow(0 0 40px rgba(255,215,154,.12)); }
+  .lockup { width: min(440px, 100%); }
+  .light { background: #f4f1ea; border-color: #ddd8cc; }
+  .light::after { border-color: rgba(0,0,0,.12); }
+  .light img { width: min(440px, 100%); }
+  .caption { display: flex; justify-content: space-between; gap: 16px; padding: 12px 2px 0; font-family: var(--mono); font-size: .62rem; letter-spacing: .14em; color: var(--muted-2); text-transform: uppercase; }
+  .sizes { display: flex; align-items: end; gap: 36px; justify-content: center; padding: 8px 0; }
+  .sizes div { text-align: center; font-family: var(--mono); font-size: .58rem; color: var(--muted-2); letter-spacing: .1em; }
+  .sizes img { display: block; margin: 0 auto 12px; }
+  .palette { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .chip { border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
+  .chip i { display: block; height: 92px; }
+  .chip p { margin: 0; padding: 12px 14px; font-family: var(--mono); font-size: .6rem; line-height: 1.9; color: var(--muted); letter-spacing: .08em; }
+  .chip b { display: block; color: var(--ink); font-weight: 500; letter-spacing: .12em; }
+  .notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
+  .note { border-top: 1px solid var(--line); padding-top: 16px; }
+  .note h3 { margin: 0 0 6px; font-size: .9rem; font-weight: 600; }
+  .note p { margin: 0; color: var(--muted); font-size: .82rem; }
+  .back { display: inline-flex; align-items: center; gap: 8px; margin-top: 48px; font-family: var(--mono); font-size: .68rem; letter-spacing: .14em; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .back:hover { color: var(--star); border-color: var(--star); }
+  @media (max-width: 760px) {
+    .two, .notes { grid-template-columns: 1fr; }
+    .palette { grid-template-columns: repeat(2, 1fr); }
+    .panel { min-height: 220px; padding: 28px; }
+    .mark-lg { width: 140px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="kicker">YUSEASEEKER / BRAND MARK · 01</p>
+    <h1>欲海星辰 · 品牌标识</h1>
+    <p class="intro">一圈轨道是求索的路径，一颗星是方向。金与海青，构成欲海与星辰的两极。</p>
+    <hr class="rule" />
+
+    <div class="grid two">
+      <div>
+        <div class="panel"><img class="mark-lg" src="assets/logo-mark.svg" alt="欲海星辰图形标志" /></div>
+        <p class="caption"><span>PRIMARY MARK</span><span>图形标志</span></p>
+      </div>
+      <div>
+        <div class="panel"><img class="lockup" src="assets/logo-horizontal.svg" alt="欲海星辰横向标志" /></div>
+        <p class="caption"><span>HORIZONTAL LOCKUP</span><span>横向组合</span></p>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:16px">
+      <div>
+        <div class="panel light"><img src="assets/logo-horizontal-light.svg" alt="浅色背景下的横向标志" /></div>
+        <p class="caption"><span>ON LIGHT</span><span>浅色背景版本</span></p>
+      </div>
+    </div>
+
+    <div class="grid two" style="margin-top:16px">
+      <div>
+        <div class="panel" style="min-height:200px">
+          <div class="sizes">
+            <div><img src="assets/logo-mark.svg" width="72" height="72" alt="" />72</div>
+            <div><img src="assets/logo-mark.svg" width="40" height="40" alt="" />40</div>
+            <div><img src="assets/logo-mark.svg" width="24" height="24" alt="" />24</div>
+          </div>
+        </div>
+        <p class="caption"><span>SCALE</span><span>缩小仍可辨识</span></p>
+      </div>
+      <div>
+        <div class="panel" style="min-height:200px; padding:26px">
+          <div class="palette" style="width:100%">
+            <div class="chip"><i style="background:#ffd79a"></i><p><b>STAR</b>#FFD79A</p></div>
+            <div class="chip"><i style="background:#7ce8d5"></i><p><b>SEA</b>#7CE8D5</p></div>
+            <div class="chip"><i style="background:#06070c;"></i><p><b>INK</b>#06070C</p></div>
+            <div class="chip"><i style="background:#f4f1ea"></i><p><b>PAPER</b>#F4F1EA</p></div>
+          </div>
+        </div>
+        <p class="caption"><span>PALETTE</span><span>品牌色</span></p>
+      </div>
+    </div>
+
+    <div class="notes">
+      <div class="note"><h3>留白</h3><p>标志四周至少留出一个星形的高度，不与文字或其他图形贴边。</p></div>
+      <div class="note"><h3>最小尺寸</h3><p>图形标志不小于 24px，横向组合不小于 120px 宽。</p></div>
+      <div class="note"><h3>不要这样用</h3><p>不要拉伸、不要描边、不要给星形添加投影以外的特效，也不要把它放在高饱和照片上。</p></div>
+    </div>
+
+    <a class="back" href="index.html">← 返回官网</a>
+  </div>
+</body>
+</html>

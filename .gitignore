@@ -1,0 +1,16 @@
+# 依赖与构建产物
+node_modules/
+.tef_dist/
+dist/
+
+# 密钥与环境变量
+.env
+.env.*
+
+# EdgeOne 部署缓存（保留 project.json 以便复部署）
+.edgeone/*
+!.edgeone/project.json
+
+# 系统文件
+.DS_Store
+Thumbs.db

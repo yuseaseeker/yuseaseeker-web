@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>欲海星辰 YUSEASEEKER · 品牌视觉 / 网站研发 / 云端部署</title>
+  <meta name="description" content="欲海星辰（YuseaSeeker）是一个小工作室，做品牌视觉、网站与小程序开发、服务器部署和上线后的维护。商务邮箱 yuseaseeker@chengbuwan.com。" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta property="og:title" content="欲海星辰 YUSEASEEKER" />
+  <meta property="og:description" content="一个小工作室，做品牌视觉、网站与小程序开发、服务器部署和上线后的维护。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="欲海星辰 YUSEASEEKER" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://yuseaseeker.chengbuwan.com/" />
+  <link rel="canonical" href="https://yuseaseeker.chengbuwan.com/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到主要内容</a>
+
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="yuseaGold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff7e8" />
+        <stop offset=".45" stop-color="#ffd79a" />
+        <stop offset="1" stop-color="#f0b46a" />
+      </linearGradient>
+      <linearGradient id="yuseaRing" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff7e8" />
+        <stop offset=".55" stop-color="#c9c9cf" />
+        <stop offset="1" stop-color="#71717a" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="欲海星辰 首页">
+        <svg class="brand-mark" viewBox="0 0 96 96" aria-hidden="true">
+          <circle cx="48" cy="48" r="33" fill="none" stroke="url(#yuseaRing)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="168 40" transform="rotate(-58 48 48)" />
+          <ellipse cx="48" cy="48" rx="40" ry="10.5" fill="none" stroke="#eef0f6" stroke-opacity=".22" stroke-width="1.2" transform="rotate(-32 48 48)" />
+          <circle cx="15.5" cy="70.5" r="2.1" fill="#fafafa" opacity=".7" />
+          <path d="M35 71c2.6-3 5.2-3 7.8 0s5.2 3 7.8 0 5.2-3 7.8 0" fill="none" stroke="#a1a1aa" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M80.5 12C80.5 18.7 85.9 24.1 92.6 24.1C85.9 24.1 80.5 29.5 80.5 36.2C80.5 29.5 75.1 24.1 68.4 24.1C75.1 24.1 80.5 18.7 80.5 12Z" fill="#fafafa" />
+          <path d="M71 66c0 2.4 1.9 4.3 4.3 4.3-2.4 0-4.3 1.9-4.3 4.3 0-2.4-1.9-4.3-4.3-4.3 2.4 0 4.3-1.9 4.3-4.3Z" fill="#fafafa" opacity=".7" />
+        </svg>
+        <span class="brand-text">
+          <strong>欲海星辰</strong>
+          <span>YUSEASEEKER</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="primaryNav" aria-label="主导航">
+        <a href="#capabilities">做什么</a>
+        <a href="#pipeline">怎么做</a>
+        <a href="#about">关于</a>
+        <a href="#ecosystem">在做的东西</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-text-link" href="os/" target="_blank" rel="noopener">Web OS</a>
+        <a class="nav-text-link" href="https://freessl.chengbuwan.com" target="_blank" rel="noopener">免费 SSL</a>
+        <a class="button button-primary nav-cta" href="#contact">
+          说说你的项目
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开导航菜单">
+        <span></span><span></span>
+      </button>
+    </div>
+
+
+  </header>
+
+  <!-- 菜单必须放在 header 外面：header 滚动后带 backdrop-filter，
+       会成为 fixed 子元素的包含块，把菜单裁成一条 -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="移动端导航">
+      <a href="#capabilities">做什么</a>
+      <a href="#pipeline">怎么做</a>
+      <a href="#about">关于</a>
+      <a href="#ecosystem">在做的东西</a>
+      <a href="#contact">联系</a>
+      <a href="os/">Web OS <span>↗</span></a>
+      <a href="https://freessl.chengbuwan.com" target="_blank" rel="noopener">免费 SSL <span>↗</span></a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-a" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-b" aria-hidden="true"></div>
+      <div class="hero-arc hero-arc-a" aria-hidden="true"></div>
+      <div class="hero-arc hero-arc-b" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-kicker hero-enter" style="--delay: 80ms">
+          <i class="status-dot" aria-hidden="true"></i>
+          独立工作室
+          <span class="kicker-divider" aria-hidden="true"></span>
+          中国 · GMT+8
+        </div>
+
+        <div class="hero-mark hero-enter" style="--delay: 140ms">
+          <div class="particle-stage" id="particleStage">
+            <img class="particle-fallback" id="particleFallback" src="assets/logo-mark.svg" alt="欲海星辰 标志" />
+            <canvas id="particleLogo" aria-hidden="true"></canvas>
+            <div class="particle-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <h1 class="hero-title hero-enter" id="hero-title" style="--delay: 220ms">
+          <span>品牌、网站、系统，</span>
+          <span class="title-dim">一个团队做完。</span>
+        </h1>
+
+        <p class="hero-copy hero-enter" style="--delay: 300ms">
+          欲海星辰是一个小工作室。我们做品牌视觉、网站与小程序开发，
+          也管服务器和上线之后的事。项目从几周到两三个月，需求直接跟做事的人聊。
+        </p>
+
+        <div class="hero-actions hero-enter" style="--delay: 380ms">
+          <a class="button button-primary button-large" href="#contact">
+            说说你的项目
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+          </a>
+          <a class="button button-secondary button-large" href="#capabilities">我们做哪些事</a>
+        </div>
+
+        <div class="hero-proof hero-enter" style="--delay: 460ms" aria-label="服务概览">
+          <div class="proof-item"><strong>04</strong><span>服务方向</span></div>
+          <div class="proof-item"><strong>01</strong><span>条完整链路</span></div>
+          <div class="proof-item"><strong>72h</strong><span>首版原型</span></div>
+          <div class="proof-item"><strong>全栈</strong><span>研发与运维</span></div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#capabilities" aria-label="向下浏览">
+        <span>SCROLL TO EXPLORE</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="section capabilities" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="section-shell">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow">WHAT WE DO / 01</p>
+            <h2 id="capabilities-title">四类活，<br />通常是一起接的。</h2>
+          </div>
+          <p class="section-summary">
+            这四类活很少拆开单独做——设计定下来的东西，到开发阶段才发现做不了，
+            比一开始讲清楚要麻烦得多。
+          </p>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card" data-reveal style="--reveal-delay: 0ms">
+            <div class="card-topline">
+              <span class="card-index">01</span>
+              <span class="card-tag">BRAND</span>
+            </div>
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/><circle cx="12" cy="12" r="3.2"/></svg>
+            </div>
+            <h3>品牌与视觉</h3>
+            <p>起名、标识、一套颜色和字体的规范，最后落到官网和物料上。交的是一份别人能接着用的文档，不是几张图。</p>
+            <ul class="tag-list" aria-label="相关能力">
+              <li>标识设计</li><li>视觉规范</li><li>官网与物料</li>
+            </ul>
+          </article>
+
+          <article class="capability-card" data-reveal style="--reveal-delay: 80ms">
+            <div class="card-topline">
+              <span class="card-index">02</span>
+              <span class="card-tag">ENGINEERING</span>
+            </div>
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z"/><path d="m4.5 7.5 7.5 4.2 7.5-4.2M12 11.7V21"/></svg>
+            </div>
+            <h3>网站与小程序</h3>
+            <p>官网、小程序、管理后台。前端 React 或 Vue，后端 Node，数据库 MySQL，按项目选。代码交付后能继续维护。</p>
+            <ul class="tag-list" aria-label="相关能力">
+              <li>官网</li><li>小程序</li><li>管理后台</li><li>接口开发</li>
+            </ul>
+          </article>
+
+          <article class="capability-card" data-reveal style="--reveal-delay: 160ms">
+            <div class="card-topline">
+              <span class="card-index">03</span>
+              <span class="card-tag">INFRASTRUCTURE</span>
+            </div>
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
+            </div>
+            <h3>服务器与部署</h3>
+            <p>域名解析、HTTPS 证书、CDN 加速、监控告警和定期备份。这些不难，但漏一项就够折腾半天，通常一次配好。</p>
+            <ul class="tag-list" aria-label="相关能力">
+              <li>域名与证书</li><li>CDN 加速</li><li>监控告警</li><li>数据备份</li>
+            </ul>
+          </article>
+
+          <article class="capability-card" data-reveal style="--reveal-delay: 240ms">
+            <div class="card-topline">
+              <span class="card-index">04</span>
+              <span class="card-tag">AFTER LAUNCH</span>
+            </div>
+            <div class="capability-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 17.5h18"/><path d="M6 17.5V11l6-4 6 4v6.5"/><path d="M10 17.5v-3.5h4v3.5"/></svg>
+            </div>
+            <h3>上线之后</h3>
+            <p>改文案、修 bug、加小功能，按次或按月结算。也帮客户看访问数据，决定下一步先改哪里。</p>
+            <ul class="tag-list" aria-label="相关能力">
+              <li>内容调整</li><li>功能迭代</li><li>数据复盘</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="capability-footnote" data-reveal>
+          <span>ONE TEAM · ONE PIPELINE · ONE OUTCOME</span>
+          <p>四类活由同一批人做，中间不转手。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pipeline" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="section-shell pipeline-layout">
+        <div class="pipeline-sticky">
+          <p class="eyebrow" data-reveal>DELIVERY LOOP / 02</p>
+          <h2 id="pipeline-title" data-reveal>大概是这样<br />一步步来的。</h2>
+          <p class="section-summary" data-reveal>
+            没有很复杂的流程。下面是通常的顺序，具体项目按情况调整。
+          </p>
+
+          <div class="system-panel" data-reveal>
+            <div class="system-panel-head">
+              <span>YUSEASEEKER / DELIVERY OS</span>
+              <span class="live-label"><i></i> LIVE LOOP</span>
+            </div>
+            <div class="orbit-visual" aria-hidden="true">
+              <div class="orbit-ring orbit-ring-a"></div>
+              <div class="orbit-ring orbit-ring-b"></div>
+              <div class="orbit-ring orbit-ring-c"></div>
+              <span class="orbit-node node-a">需求</span>
+              <span class="orbit-node node-b">研发</span>
+              <span class="orbit-node node-c">上线</span>
+              <span class="orbit-node node-d">维护</span>
+              <div class="orbit-core">
+                <small>FULL STACK</small>
+                <strong>YS</strong>
+                <span>01 — 05</span>
+              </div>
+            </div>
+            <div class="system-panel-foot">
+              <div><span>计价</span><strong>按项目报价</strong></div>
+              <div><span>付款</span><strong>分阶段</strong></div>
+              <div><span>协作</span><strong>GMT+8</strong></div>
+            </div>
+          </div>
+
+          <p class="pipeline-note" data-reveal>
+            报价写在合同里，改动范围重新算钱，这条提前讲清楚。
+            有疑问随时问，一般不会拖到第二天。
+          </p>
+        </div>
+
+        <ol class="delivery-steps">
+          <li data-reveal>
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <span class="step-label">TALK</span>
+              <h3>先聊清楚要做什么</h3>
+              <p>一次电话或几轮消息，把目标、用户、预算和截止时间对齐。这步免费，聊完觉得不合适也没关系。</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <span class="step-label">PROTOTYPE</span>
+              <h3>出一版原型给你看</h3>
+              <p>先给能点的原型，不是最终视觉稿。你提前看到走起来是什么样，不合适这时候改，比写完了再改便宜得多。</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <span class="step-label">BUILD</span>
+              <h3>开发，按周给你看</h3>
+              <p>每周发一个能点开的版本，不是等到最后一次性交付。你随时能提意见，我们随时能调。</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <span class="step-label">DEPLOY</span>
+              <h3>部署上线</h3>
+              <p>域名、证书、服务器、CDN 一次配好，给你一份上线清单，哪天换服务器照着做就行。</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <span class="step-label">KEEP</span>
+              <h3>之后</h3>
+              <p>上线不等于结束。需要改的地方按次或按月处理，也可以把维护整体交过来。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-shell">
+        <div class="about-layout">
+          <div class="about-main" data-reveal>
+            <p class="eyebrow">ABOUT / 03</p>
+            <h2 id="about-title">一支把设计和工程<br />放在同一张桌子上的团队。</h2>
+            <p class="about-lead">
+              设计、开发、部署是同一批人在做，所以决定改起来不用开会。
+              工作室规模小，能接的项目有限，每个项目都会真的投入时间，不转包也不挂名。
+              名字取自「欲海」和「星辰」：一片嘈杂的信息海，和穿过它之后还看得清的那个点。
+            </p>
+          </div>
+
+          <div class="about-facts" data-reveal>
+            <div class="fact-row"><span>团队</span><strong>设计 · 研发 · 运维 · 内容</strong></div>
+            <div class="fact-row"><span>合作方式</span><strong>项目制 / 长期维护</strong></div>
+            <div class="fact-row"><span>响应</span><strong>工作日 24 小时内</strong></div>
+            <div class="fact-row"><span>所在地</span><strong>中国 · 远程</strong></div>
+          </div>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric" data-reveal><strong>04</strong><span>服务方向</span></div>
+          <div class="metric" data-reveal style="--reveal-delay: 80ms"><strong>01</strong><span>条完整链路</span></div>
+          <div class="metric" data-reveal style="--reveal-delay: 160ms"><strong>72h</strong><span>首版原型</span></div>
+          <div class="metric" data-reveal style="--reveal-delay: 240ms"><strong>&lt;24h</strong><span>工作日响应</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
+      <div class="section-shell">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow">EXPLORE / 04</p>
+            <h2 id="ecosystem-title">在做的东西。</h2>
+          </div>
+          <p class="section-summary">自己的工具和跟朋友合作的项目，可以直接点开看。</p>
+        </div>
+
+        <div class="ecosystem-grid">
+          <a class="ecosystem-card" href="https://freessl.chengbuwan.com" target="_blank" rel="noopener" data-reveal>
+            <div class="ecosystem-top"><span>01 / PRODUCT</span><span class="arrow">↗</span></div>
+            <div>
+              <h3>免费 SSL 申请</h3>
+              <p>给个人站点和很小的团队用的免费证书入口。自己维护的，因为老有朋友问去哪申请证书。</p>
+            </div>
+            <span class="ecosystem-link">freessl.chengbuwan.com</span>
+          </a>
+
+          <a class="ecosystem-card" href="https://www.waystudio.cn" target="_blank" rel="noopener" data-reveal style="--reveal-delay: 80ms">
+            <div class="ecosystem-top"><span>02 / COLLAB</span><span class="arrow">↗</span></div>
+            <div>
+              <h3>WAY win10</h3>
+              <p>和 WAY 工作室一起做的项目。细节还在整理，做好了会放上来。</p>
+            </div>
+            <span class="ecosystem-link">合作项目 · WAY STUDIO</span>
+          </a>
+
+          <a class="ecosystem-card" href="os/" data-reveal style="--reveal-delay: 160ms">
+            <div class="ecosystem-top"><span>03 / WEB OS</span><span class="arrow">↗</span></div>
+            <div>
+              <h3>Web OS</h3>
+              <p>自己写着玩的一个浏览器桌面：有窗口、任务栏、便签和文档，带一个能搜网页的浏览器。</p>
+            </div>
+            <span class="ecosystem-link">打开 Web OS</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-layout">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow">START A CONVERSATION / 05</p>
+          <h2 id="contact-title">写信或填表<br />都行。</h2>
+          <p>写清楚要做什么、给谁用、什么时候要，我们回得会快一些。</p>
+
+          <div class="contact-channel">
+            <span>商务邮箱</span>
+            <a href="mailto:yuseaseeker@chengbuwan.com">yuseaseeker@chengbuwan.com</a>
+          </div>
+
+          <div class="contact-channel">
+            <span>回复时间</span>
+            <a href="#contact">工作日一般当天或第二天</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal>
+          <div class="form-row">
+            <label>
+              <span>怎么称呼你</span>
+              <input type="text" name="name" autocomplete="name" placeholder="称呼" required />
+            </label>
+            <label>
+              <span>邮箱</span>
+              <input type="email" name="email" autocomplete="email" placeholder="name@example.com" required />
+            </label>
+          </div>
+          <label>
+            <span>想做什么</span>
+            <input type="text" name="subject" placeholder="例如：一个产品官网 / 小程序" required />
+          </label>
+          <label>
+            <span>简单说说</span>
+            <textarea name="message" rows="5" placeholder="做什么、给谁用、什么时候想要、大概预算" required></textarea>
+          </label>
+          <div class="form-footer">
+            <p>信息只用于这次沟通。</p>
+            <button class="button button-primary button-large" type="submit" id="submitButton">
+              <span>发出去</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+            </button>
+          </div>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 96 96" aria-hidden="true">
+          <circle cx="48" cy="48" r="33" fill="none" stroke="url(#yuseaRing)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="168 40" transform="rotate(-58 48 48)" />
+          <ellipse cx="48" cy="48" rx="40" ry="10.5" fill="none" stroke="#eef0f6" stroke-opacity=".22" stroke-width="1.2" transform="rotate(-32 48 48)" />
+          <path d="M80.5 12C80.5 18.7 85.9 24.1 92.6 24.1C85.9 24.1 80.5 29.5 80.5 36.2C80.5 29.5 75.1 24.1 68.4 24.1C75.1 24.1 80.5 18.7 80.5 12Z" fill="#fafafa" />
+        </svg>
+        <p>品牌视觉、网站与小程序研发<br />服务器部署与上线维护</p>
+      </div>
+      <div class="footer-links">
+        <a href="#capabilities">做什么</a>
+        <a href="#pipeline">怎么做</a>
+        <a href="#about">关于</a>
+        <a href="#ecosystem">在做的东西</a>
+        <a href="#contact">联系</a>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> 欲海星辰 YUSEASEEKER</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="js/particle-logo.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

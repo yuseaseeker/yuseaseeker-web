@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="欲海星辰 YUSEASEEKER">
+  <defs>
+    <linearGradient id="ringH" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd79a"/>
+      <stop offset=".55" stop-color="#ffd79a" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#7ce8d5"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7e8"/>
+      <stop offset=".45" stop-color="#ffd79a"/>
+      <stop offset="1" stop-color="#f0b46a"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(14 32)">
+    <circle cx="48" cy="48" r="33" fill="none" stroke="url(#ringH)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="168 40" transform="rotate(-58 48 48)"/>
+    <ellipse cx="48" cy="48" rx="40" ry="10.5" fill="none" stroke="#eef0f6" stroke-opacity=".2" stroke-width="1.2" transform="rotate(-32 48 48)"/>
+    <circle cx="15.5" cy="70.5" r="2.1" fill="#7ce8d5" opacity=".75"/>
+    <path d="M35 71c2.6-3 5.2-3 7.8 0s5.2 3 7.8 0 5.2-3 7.8 0" fill="none" stroke="#7ce8d5" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M80.5 12C80.5 18.7 85.9 24.1 92.6 24.1C85.9 24.1 80.5 29.5 80.5 36.2C80.5 29.5 75.1 24.1 68.4 24.1C75.1 24.1 80.5 18.7 80.5 12Z" fill="url(#goldH)"/>
+    <path d="M71 66c0 2.4 1.9 4.3 4.3 4.3-2.4 0-4.3 1.9-4.3 4.3 0-2.4-1.9-4.3-4.3-4.3 2.4 0 4.3-1.9 4.3-4.3Z" fill="#fff3dc" opacity=".7"/>
+  </g>
+
+  <line x1="140" y1="36" x2="140" y2="124" stroke="#ffffff" stroke-opacity=".14"/>
+
+  <text x="174" y="83" fill="#eef0f6" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="44" font-weight="700" letter-spacing="4">欲海星辰</text>
+  <text x="176" y="113" fill="#8b91a3" font-family="'JetBrains Mono','Cascadia Mono',Consolas,monospace" font-size="13" letter-spacing="7">YUSEASEEKER</text>
+</svg>

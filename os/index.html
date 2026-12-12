@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1522">
+  <meta name="description" content="欲海星辰 OS · 一个运行在浏览器里的桌面系统">
+  <title>欲海星辰 OS · YUSEASEKR OS</title>
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/apps.css">
+  <link rel="stylesheet" href="css/browser.css">
+  <link rel="stylesheet" href="css/windows.css">
+</head>
+<body>
+  <div id="boot-screen" class="boot-screen">
+    <div class="win-boot-inner">
+      <div class="win-boot-logo" id="boot-logo"></div>
+      <div class="win-boot-spinner"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="win-boot-text">正在启动 欲海星辰 OS</div>
+    </div>
+    <div class="win-boot-foot"><span>YUSEASEKR OS</span><span>版本 1.0.0</span></div>
+  </div>
+
+  <div id="os" class="os" data-wallpaper="bloom">
+    <div class="wallpaper" aria-hidden="true">
+      <div class="wall-base"></div>
+      <div class="wall-bloom">
+        <span class="petal p1"></span>
+        <span class="petal p2"></span>
+        <span class="petal p3"></span>
+        <span class="petal p4"></span>
+        <span class="petal p5"></span>
+        <span class="petal p6"></span>
+      </div>
+      <div class="wall-core"></div>
+      <div class="wall-grain"></div>
+      <div class="wall-vignette"></div>
+    </div>
+
+    <div id="dim-overlay" class="dim-overlay"></div>
+
+    <div class="desktop-layer" id="desktop-layer">
+      <div class="desktop-icons" id="desktop-icons"></div>
+    </div>
+
+    <div class="window-layer" id="window-layer"></div>
+    <div class="snap-preview" id="snap-preview" hidden></div>
+
+    <div class="alt-tab" id="alt-tab" hidden></div>
+
+    <nav class="taskbar" id="taskbar" aria-label="任务栏">
+      <div class="taskbar-center">
+        <button class="tb-btn tb-start" id="start-button" title="开始" aria-label="开始">
+          <span class="tb-logo" id="start-logo"></span>
+        </button>
+        <button class="tb-btn tb-search" id="taskbar-search" title="搜索">
+          <span class="tb-search-icon"></span>
+          <span class="tb-search-text">搜索</span>
+        </button>
+        <button class="tb-btn tb-taskview" id="task-view" title="任务视图" aria-label="任务视图"></button>
+        <div class="taskbar-apps" id="taskbar-apps"></div>
+      </div>
+      <div class="taskbar-tray">
+        <button class="tray-group" id="tray-quick" title="网络、声音、电池">
+          <span class="tray-ic" id="tray-wifi"></span>
+          <span class="tray-ic" id="tray-volume"></span>
+          <span class="tray-battery" id="tray-battery"></span>
+        </button>
+        <button class="tray-clock" id="tray-clock" title="日期和时间">
+          <span id="tray-time">00:00</span>
+          <span id="tray-date">2026/1/1</span>
+        </button>
+        <button class="tray-bell" id="tray-bell" title="通知"></button>
+        <button class="show-desktop" id="show-desktop" title="显示桌面"></button>
+      </div>
+    </nav>
+
+    <div class="start-menu" id="start-menu" hidden>
+      <section class="start-panel" role="dialog" aria-label="开始">
+        <div class="start-search">
+          <span class="start-search-icon"></span>
+          <input type="text" id="start-input" placeholder="搜索应用、设置和文档" spellcheck="false" autocomplete="off">
+        </div>
+        <div class="start-body">
+          <div class="start-head">
+            <span>已固定</span>
+            <button class="start-all-btn" id="start-all-btn">所有应用 <span></span></button>
+          </div>
+          <div class="start-grid" id="start-grid"></div>
+          <div class="start-recent-head" id="start-recent-head">
+            <span>推荐</span>
+            <button class="start-more" id="start-more">更多 <span></span></button>
+          </div>
+          <div class="start-recommend" id="start-recommend"></div>
+        </div>
+        <div class="start-foot">
+          <button class="start-user" id="start-user">
+            <span class="start-avatar" id="start-avatar">A</span>
+            <span id="start-username">Administrator</span>
+          </button>
+          <button class="start-power" id="start-power" title="电源">电源</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="flyout quick-flyout" id="quick-panel" hidden>
+      <section class="qs-panel" role="dialog" aria-label="快速设置">
+        <div class="qs-grid">
+          <button class="qs-tile is-on" data-quick="wifi"><span class="qs-ic"></span><span><strong>WLAN</strong><small>YUSEASEKR-5G</small></span></button>
+          <button class="qs-tile" data-quick="bluetooth"><span class="qs-ic"></span><span><strong>蓝牙</strong><small>未连接</small></span></button>
+          <button class="qs-tile" data-quick="airplane"><span class="qs-ic"></span><span><strong>飞行模式</strong><small>关闭</small></span></button>
+          <button class="qs-tile" data-quick="save"><span class="qs-ic"></span><span><strong>节电模式</strong><small>关闭</small></span></button>
+          <button class="qs-tile" data-quick="night"><span class="qs-ic"></span><span><strong>夜间模式</strong><small>关闭</small></span></button>
+          <button class="qs-tile" data-quick="focus"><span class="qs-ic"></span><span><strong>专注助手</strong><small>关闭</small></span></button>
+        </div>
+        <div class="qs-slider-row">
+          <span class="qs-slider-ic" data-icon="sun"></span>
+          <input type="range" id="brightness-slider" min="30" max="100" value="100" aria-label="亮度">
+        </div>
+        <div class="qs-slider-row">
+          <span class="qs-slider-ic" data-icon="volume"></span>
+          <input type="range" id="volume-slider" min="0" max="100" value="64" aria-label="音量">
+        </div>
+        <div class="qs-accents">
+          <span>强调色</span>
+          <div class="qs-accent-list" id="quick-accents"></div>
+        </div>
+        <div class="qs-foot">
+          <span class="qs-battery"><span class="qs-battery-ic"></span><span id="qs-battery-text">86%</span></span>
+          <button class="qs-gear" id="qs-settings" title="所有设置"></button>
+        </div>
+      </section>
+    </div>
+
+    <div class="flyout notif-flyout" id="notif-panel" hidden>
+      <section class="notif-panel" role="dialog" aria-label="通知">
+        <div class="notif-top">
+          <span>通知</span>
+          <button id="notif-clear">全部清除</button>
+        </div>
+        <div class="notif-list" id="notif-list"></div>
+        <div class="ncal">
+          <div class="ncal-head">
+            <strong id="ncal-title">2026年1月</strong>
+            <span class="ncal-nav"><button id="ncal-prev">‹</button><button id="ncal-next">›</button></span>
+          </div>
+          <div class="ncal-week"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+          <div class="ncal-grid" id="ncal-grid"></div>
+        </div>
+        <div class="notif-foot">
+          <span id="notif-clock">00:00:00</span>
+          <button id="notif-expand">打开日历</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="search-overlay" id="search-overlay" hidden>
+      <div class="search-scrim"></div>
+      <section class="search-panel" role="dialog" aria-label="搜索">
+        <div class="search-head">
+          <span class="search-panel-icon"></span>
+          <input type="text" id="search-input" placeholder="输入以搜索应用、文档或网页" spellcheck="false" autocomplete="off">
+          <kbd class="search-esc">Esc</kbd>
+        </div>
+        <div class="search-results" id="search-results"></div>
+        <div class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 打开</span><span class="search-tip">欲海星辰 OS</span></div>
+      </section>
+    </div>
+
+    <div class="lock-screen" id="lock-screen" hidden>
+      <div class="lock-backdrop"></div>
+      <div class="lock-inner">
+        <div class="lock-clock-wrap">
+          <div class="lock-clock" id="lock-clock">00:00</div>
+          <div class="lock-date" id="lock-date">2026年1月1日 星期四</div>
+        </div>
+        <div class="lock-user-card">
+          <span class="lock-avatar" id="lock-avatar">A</span>
+          <strong id="lock-username">Administrator</strong>
+          <button class="lock-unlock" id="lock-unlock">登录</button>
+          <span class="lock-hint">按 Enter 登录</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast-stack" class="toast-stack"></div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/apps/writer.js"></script>
+  <script src="js/apps/sheets.js"></script>
+  <script src="js/apps/slides.js"></script>
+  <script src="js/apps/browser.js"></script>
+  <script src="js/apps/files.js"></script>
+  <script src="js/apps/notes.js"></script>
+  <script src="js/apps/calendar.js"></script>
+  <script src="js/apps/calculator.js"></script>
+  <script src="js/apps/terminal.js"></script>
+  <script src="js/apps/settings.js"></script>
+  <script src="js/wm.js"></script>
+  <script src="js/desktop.js"></script>
+</body>
+</html>
