@@ -95,7 +95,7 @@ node server.js    # 零依赖，Node 18+；默认 8080，可用 PORT=xxxx 换端
 
 ```bash
 cd 默认项目
-git remote add origin https://github.com/<用户名>/<仓库名>.git
+git remote add origin https://github.com/yuseaseeker/yuseaseeker-web.git
 git push -u origin main
 ```
 
@@ -113,7 +113,7 @@ git push -u origin main
 
 | 类型 | 主机记录 | 记录值 |
 | --- | --- | --- |
-| CNAME | `yuseaseeker` | `<用户名>.github.io` |
+| CNAME | `yuseaseeker` | `yuseaseeker.github.io` |
 
 不要删改 `chengbuwan.com` 根域名已有的 A / CNAME 记录。
 
