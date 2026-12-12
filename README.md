@@ -87,6 +87,12 @@ node server.js    # 零依赖，Node 18+；默认 8080，可用 PORT=xxxx 换端
 
 ---
 
+## 线上地址
+
+- 仓库：<https://github.com/yuseaseeker/yuseaseeker-web>
+- 站点：<https://yuseaseeker.chengbuwan.com/>
+- 备用：<https://yuseaseeker.github.io/yuseaseeker-web/>
+
 ## 部署到 GitHub Pages
 
 仓库已初始化（分支 `main`），`CNAME` 与 `.nojekyll` 已就位。
