@@ -83,3 +83,46 @@ node server.js    # 零依赖，Node 18+；默认 8080，可用 PORT=xxxx 换端
 - 桌面右键 → 新建：文档 / 表格 / 演示 / **文本文件 (TXT)**
 - TXT 在写字板中以纯文本模式打开，保存即纯文本
 - 手机 / 窄屏（< 700px）窗口自动最大化；桌面图标按列自动换行排布
+
+
+---
+
+## 部署到 GitHub Pages
+
+仓库已初始化（分支 `main`），`CNAME` 与 `.nojekyll` 已就位。
+
+### 1. 推代码
+
+```bash
+cd 默认项目
+git remote add origin https://github.com/<用户名>/<仓库名>.git
+git push -u origin main
+```
+
+### 2. 开 Pages
+
+仓库 → Settings → Pages：
+
+- Source 选 **Deploy from a branch**
+- Branch 选 `main`，目录 `/ (root)`
+- 保存
+
+### 3. 配域名（子域名方式，不动根域名）
+
+在你的 DNS 服务商给 `yuseaseeker` 加一条记录：
+
+| 类型 | 主机记录 | 记录值 |
+| --- | --- | --- |
+| CNAME | `yuseaseeker` | `<用户名>.github.io` |
+
+不要删改 `chengbuwan.com` 根域名已有的 A / CNAME 记录。
+
+等解析生效（几分钟到几小时），回到 Settings → Pages 勾选 **Enforce HTTPS**。
+
+### 4. 关于内置浏览器
+
+GitHub Pages 是纯静态托管，`os/server.js` 那套本机代理**不会运行**。
+浏览器应用已做降级：探测不到 `/api/ping` 时自动改用公共代理，
+只是国内网络下公共代理经常不通，搜索可能仍然失败。
+
+要完整的家庭 IP 直连搜索，得让 `node os/server.js` 在能访问网络的机器上跑着。
