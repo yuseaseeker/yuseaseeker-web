@@ -162,7 +162,7 @@
       {
         layout: 'cover',
         theme: 'ocean',
-        kicker: 'YUSEASEKR OS · 2026',
+        kicker: 'YUSEASEEKER OS · 2026',
         title: '2026 年度工作汇报',
         subtitle: '产品与运营团队'
       },

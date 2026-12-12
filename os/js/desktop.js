@@ -250,7 +250,7 @@
     const blank = type === 'sheets'
       ? { cells: {}, formats: {}, colWidths: {} }
       : type === 'slides'
-        ? { slides: [{ layout: 'cover', theme: 'ocean', kicker: 'YUSEASEKR OS', title: '未命名演示', subtitle: '单击编辑标题' }] }
+        ? { slides: [{ layout: 'cover', theme: 'ocean', kicker: 'YUSEASEEKER OS', title: '未命名演示', subtitle: '单击编辑标题' }] }
         : '<p><br></p>';
     const name = type === 'sheets' ? '未命名表格' : type === 'slides' ? '未命名演示' : type === 'text' ? '未命名文本' : '未命名文档';
     const doc = YOS.fs.create(type, name, blank);
@@ -501,7 +501,7 @@
     if (tile) {
       tile.classList.toggle('is-on', on);
       const small = tile.querySelector('small');
-      if (small) small.textContent = on ? 'YUSEASEKR-5G' : '已断开';
+      if (small) small.textContent = on ? 'YUSEASEEKER-5G' : '已断开';
     }
   }
 

@@ -54,7 +54,7 @@
           <div class="slide-kicker"><span class="kicker-line"></span><span${e}${field('kicker')}>${text(s.kicker)}</span></div>
           <h1 class="slide-title-cover"${e}${field('title')}>${text(s.title)}</h1>
           <p class="slide-subtitle"${e}${field('subtitle')}>${text(s.subtitle)}</p>
-          <div class="slide-signature"><span></span>YUSEASEKR · 欲海星辰<span class="sig-year">2026</span></div>
+          <div class="slide-signature"><span></span>YUSEASEEKER · 欲海星辰<span class="sig-year">2026</span></div>
         </div>
         <div class="slide-art slide-art-cover">
           <div class="cover-orb"></div>
@@ -69,7 +69,7 @@
       <div class="slide-grid"></div>
       ${body}
       <div class="slide-foot">
-        <span class="slide-foot-brand">YUSEASEKR OS</span>
+        <span class="slide-foot-brand">YUSEASEEKER OS</span>
         <span class="slide-page">${String(index + 1).padStart(2, '0')}</span>
       </div>
     </div>`;
@@ -80,7 +80,7 @@
       slides: [{
         layout: 'cover',
         theme: 'ocean',
-        kicker: 'YUSEASEKR OS',
+        kicker: 'YUSEASEEKER OS',
         title: name || '未命名演示',
         subtitle: '单击编辑标题'
       }]
@@ -315,7 +315,7 @@
         slides.splice(currentIndex + 1, 0, {
           layout: 'content',
           theme: last.theme || 'ocean',
-          kicker: 'YUSEASEKR OS',
+          kicker: 'YUSEASEEKER OS',
           title: '新的一页',
           subtitle: '',
           bullets: ['从一个清晰的句子开始', '让画面替文字呼吸']

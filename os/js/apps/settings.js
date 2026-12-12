@@ -46,7 +46,7 @@
               <button data-section="about">${YOS.icon('info')}<span>关于</span></button>
             </nav>
             <div class="settings-sidebar-foot">
-              <div class="settings-mini-logo">${YOS.logo(24)}<span>YUSEASEKR OS</span></div>
+              <div class="settings-mini-logo">${YOS.logo(24)}<span>YUSEASEEKER OS</span></div>
               <span>版本 1.0.0</span>
             </div>
           </aside>
@@ -131,7 +131,7 @@
           <section class="settings-section">
             <div class="settings-section-head"><h2>显示</h2><span>当前显示设备信息</span></div>
             <div class="screen-card">
-              <div class="screen-visual"><span class="screen-inner">${YOS.logo(30)}<small>YUSEASEKR</small></span></div>
+              <div class="screen-visual"><span class="screen-inner">${YOS.logo(30)}<small>YUSEASEEKER</small></span></div>
               <div class="screen-info">
                 <strong>主显示器</strong>
                 <span class="screen-res">${window.screen.width} × ${window.screen.height}</span>
@@ -220,7 +220,7 @@
               <div class="about-orbit-ring r2"></div>
               <div class="about-orbit-star"></div>
             </div>
-            <span class="about-overline">YUSEASEKR OPERATING SYSTEM</span>
+            <span class="about-overline">YUSEASEEKER OPERATING SYSTEM</span>
             <h2>欲海星辰 OS</h2>
             <p>一个在浏览器中运行的桌面系统，包含办公应用与内置浏览器。</p>
             <span class="about-version">版本 1.0.0 · Build 2026.12</span>

@@ -185,7 +185,7 @@
             <div class="browser-home-inner">
               <div class="browser-home-brand">
                 <span class="home-brand-mark">${YOS.logo(46)}</span>
-                <div><span class="home-brand-name">浏览器</span><span class="home-brand-sub">YUSEASEKR OS</span></div>
+                <div><span class="home-brand-name">浏览器</span><span class="home-brand-sub">YUSEASEEKER OS</span></div>
               </div>
               <div class="home-clock-row">
                 <span class="home-greeting">${greeting}</span>

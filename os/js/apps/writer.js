@@ -93,7 +93,7 @@
           <div class="writer-scroll">
             <div class="paper">
               <div class="paper-overline">
-                <span class="paper-brand">${YOS.logo(18)} YUSEASEKR DOCUMENT</span>
+                <span class="paper-brand">${YOS.logo(18)} YUSEASEEKER DOCUMENT</span>
                 <span class="paper-page">01</span>
               </div>
               <div class="paper-editor" contenteditable="true" spellcheck="true" data-placeholder="开始输入…"></div>

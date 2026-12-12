@@ -18,7 +18,7 @@
     if (type === 'text') return '';
     if (type === 'writer') return '<p><br></p>';
     if (type === 'sheets') return { cells: {}, formats: {}, colWidths: {} };
-    return { slides: [{ layout: 'cover', theme: 'ocean', kicker: 'YUSEASEKR OS', title: '未命名演示', subtitle: '单击编辑标题' }] };
+    return { slides: [{ layout: 'cover', theme: 'ocean', kicker: 'YUSEASEEKER OS', title: '未命名演示', subtitle: '单击编辑标题' }] };
   }
 
   YOS.registerApp({
@@ -59,7 +59,7 @@
           <aside class="files-sidebar">
             <div class="files-brand">
               <span class="files-brand-logo">${YOS.logo(30)}</span>
-              <span><strong>文件</strong><small>YUSEASEKR OS</small></span>
+              <span><strong>文件</strong><small>YUSEASEEKER OS</small></span>
             </div>
             <nav class="files-nav">
               <button class="files-nav-item is-active" data-view="all">${YOS.icon('grid')}<span>我的文件</span><span class="nav-count all-count"></span></button>
@@ -158,7 +158,7 @@
           const plain = stripHTML(doc.content).slice(0, 180);
           return `<div class="file-preview preview-writer">
             <div class="preview-paper">
-              <span class="preview-overline">YUSEASEKR DOCUMENT</span>
+              <span class="preview-overline">YUSEASEEKER DOCUMENT</span>
               <strong>${YOS.escapeHTML(doc.name)}</strong>
               <span class="preview-line w90"></span><span class="preview-line w84"></span><span class="preview-line w72"></span>
               <span class="preview-snippet">${YOS.escapeHTML(plain.slice(0, 72) || '空白文档')}</span>
@@ -169,7 +169,7 @@
           const plain = String(doc.content || '').slice(0, 180);
           return `<div class="file-preview preview-text">
             <div class="preview-paper">
-              <span class="preview-overline">YUSEASEKR PLAIN TEXT</span>
+              <span class="preview-overline">YUSEASEEKER PLAIN TEXT</span>
               <strong>${YOS.escapeHTML(doc.name)}</strong>
               <span class="preview-line w90"></span><span class="preview-line w84"></span><span class="preview-line w72"></span>
               <span class="preview-snippet">${YOS.escapeHTML(plain || '空白文本')}</span>
@@ -189,10 +189,10 @@
         const slide = doc.content && doc.content.slides ? doc.content.slides[0] : null;
         return `<div class="file-preview preview-slides theme-${(slide && slide.theme) || 'aurora'}">
           <div class="preview-slide-stars"></div>
-          <span class="preview-slide-kicker">${YOS.escapeHTML((slide && slide.kicker) || 'YUSEASEKR · PRESENTATION')}</span>
+          <span class="preview-slide-kicker">${YOS.escapeHTML((slide && slide.kicker) || 'YUSEASEEKER · PRESENTATION')}</span>
           <strong>${YOS.escapeHTML((slide && slide.title) || doc.name)}</strong>
           <span class="preview-slide-sub">${YOS.escapeHTML((slide && slide.subtitle) || '')}</span>
-          <div class="preview-slide-foot"><span>YUSEASEKR OS</span><span>01</span></div>
+          <div class="preview-slide-foot"><span>YUSEASEEKER OS</span><span>01</span></div>
         </div>`;
       }
 
